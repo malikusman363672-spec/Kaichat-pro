@@ -1,0 +1,8 @@
+{
+  "name": "KaiChat",
+  "description": "Social chat",
+  "launch_path": "/index.html",
+  "icons": { "56": "/icon56.png", "112": "/icon112.png" },
+  "developer": { "name": "KaiChat" },
+  "type": "web"
+}
